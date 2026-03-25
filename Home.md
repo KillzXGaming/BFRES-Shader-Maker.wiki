@@ -21,7 +21,7 @@ Optional
 
 Example usage:
 
-Recompiles szs with the shader code. User can modify the shader options and skin count as they please along with raw code in Turbo folder, and the shader will be recompiled. -e makes the bfsha embed into the binary which mk8d uses.
+Recompiles szs with the shader code. User can modify the shader options and skin count as they please in the target .bfres along with raw code in Turbo folder, and the shader will be recompiled. -e makes the bfsha embed into the binary which mk8d uses.
 
 `BfresShaderMaker.exe -i AnimalBoy.szs -s Turbo -o AnimalBoyNew.szs -e`
 
