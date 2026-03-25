@@ -2,7 +2,7 @@
 The Switch uses a Maxwell shader binary for the Nvidia Tegra X1.
 I use UAM tool to convert the binaries and have a modified fork which outputs additional info like reflection.
 
-https://github.com/KillzXGaming/uam
+https://github.com/KillzXGaming/uam/tree/nvn
 
 The shader binaries are made into 2 parts. A control shader that provides shader information, then the byte code that stores the raw code. 
 A control shader can also store constants (used for the c1 block), assembly info, and other things.
