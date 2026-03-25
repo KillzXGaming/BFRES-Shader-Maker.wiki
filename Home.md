@@ -23,7 +23,8 @@ Example usage:
 
 Recompiles szs with the shader code. User can modify the shader options and skin count as they please along with raw code in Turbo folder, and the shader will be recompiled.
 
-BfresShaderMaker.exe -i AnimalBoy.szs -s Turbo -o AnimalBoyNew.szs -e
+`BfresShaderMaker.exe -i AnimalBoy.szs -s Turbo -o AnimalBoyNew.szs -e`
 
 Makes bfres data from blender xml but injects into an existing szs/bfres. 
-BfresShaderMaker.exe -i AnimalBoy.xml -s Turbo -o AnimalBoy.szs -e
+
+`BfresShaderMaker.exe -i AnimalBoy.xml -s Turbo -o AnimalBoy.szs -e`
