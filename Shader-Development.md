@@ -14,7 +14,7 @@ This will make atleast 4 files.
 
 <img width="773" height="476" alt="image" src="https://github.com/user-attachments/assets/4f6667f8-4092-48cd-8e8d-c70d7df99d0f" />
 
-These work like this. When you have shader code, you want to optimize it by adding in macros. Here we have the original macros in options.glsl which we can apply to our shader. The options.glsl should be adjusted if needed.
+These work like this. When you have shader code, you want to split code for multiple materials by adding in macros. Here we have the original macros in options.glsl which we can apply to our shader. The options.glsl should be adjusted if needed.
 
 <img width="679" height="321" alt="image" src="https://github.com/user-attachments/assets/8700d1b0-14a8-4735-ad94-fe3780312b78" />
 
