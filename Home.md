@@ -10,7 +10,7 @@ There are plans to change to cemu shader compiler but had no success in getting 
 - When processing a bfres, it will reassign the shader archive/model in materials to the glsl shaders provided. Only one shader model is supported atm but multiple is planned. 
 
 ## Tool usage
-- **-i (input file)**. Should be the .bfres to recompile or blender .xml to make .bfres)
+- **-i (input file)**. Should be the .bfres to recompile or blender .xml to make .bfres
 - **-s (folder with glsl shaders)**
 - **-o (output file name)** If existing bfres/szs, it will inject keeping original animations/skeleton)
 - **-e**  embeds the bfsha into the bfres (used for MK8). Default will save next to the output file.
