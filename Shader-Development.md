@@ -11,6 +11,8 @@ It outputs the following:
 - alRenderMaterial_options.txt : A list of option macros.
 - alRenderMaterial_blocks.txt : A list of uniform blocks. The user must full in with proper uniforms based on reverse engineered code. You only need to fill in the blocks you need for rendering. If the game uses gsys, you may be able to reuse my existing gsys uniforms from Turbo (MK8) shaders.
 
+## Creation example
+
 For this example, I will be making a basic shader. First make a folder for the shader.
 
 <img width="182" height="232" alt="image" src="https://github.com/user-attachments/assets/8c114530-ff74-43bb-aaad-a355ea03cbb5" />
