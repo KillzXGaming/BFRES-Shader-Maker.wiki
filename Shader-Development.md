@@ -5,11 +5,11 @@ While there is a GUI for this in progress, it will be releasing later this year.
 
 Drag/drop a .bfsha to the exe and it will output extracted contents to "Extracted/ShaderName/" .
 It outputs the following:
-- alRenderMaterialSettings.json : Settings json which can be used as a base to convert shaders. It has version info.
-- alRenderMaterial_samplers.txt : A list of samplers and their locations.
-- alRenderMaterial_attributes.txt : A list of attribute inputs and their locations.
-- alRenderMaterial_options.txt : A list of option macros.
-- alRenderMaterial_blocks.txt : A list of uniform blocks. The user must full in with proper uniforms based on reverse engineered code. You only need to fill in the blocks you need for rendering. If the game uses gsys, you may be able to reuse my existing gsys uniforms from Turbo (MK8) shaders.
+- ShaderNameSettings.json : Settings json which can be used as a base to convert shaders. It has version info.
+- ShaderName_samplers.txt : A list of samplers and their locations.
+- ShaderName_attributes.txt : A list of attribute inputs and their locations.
+- ShaderName_options.txt : A list of option macros.
+- ShaderName_blocks.txt : A list of uniform blocks. The user must full in with proper uniforms based on reverse engineered code. You only need to fill in the blocks you need for rendering. If the game uses gsys, you may be able to reuse my existing gsys uniforms from Turbo (MK8) shaders.
 
 ## Creation example
 
@@ -27,7 +27,7 @@ The naming can be whatever, but make sure the extensions are:
 - .geom for geometry shader
 - .comp for compute shader
 
-You will need to copy the alRenderMaterial_options txt values along with the alRenderMaterial_blocks txt data.
+You will need to copy the ShaderName_options txt values along with the ShaderName_blocks txt data.
 
 For this sample, I will make up a simple example:
 
@@ -73,7 +73,7 @@ layout(std140, binding = 1)  uniform cMaterial //@ id="cMaterial"
 
 ```
 
-Next setup your vertex and fragment shaders. We need to paste in alRenderMaterial_attributes.txt data to Vertex.vert. Optionally you can add in some samplers in alRenderMaterial_samplers if your vertex may shader uses any.
+Next setup your vertex and fragment shaders. We need to paste in ShaderName_attributes.txt data to Vertex.vert. Optionally you can add in some samplers in  ShaderName_samplers if your vertex may shader uses any.
 Make sure you include our shared glsl with ```#include "Shared.glsl"```
 
 ```glsl
@@ -102,7 +102,7 @@ void main()
 }
 ```
 
-For Pixel.frag, make sure you have alRenderMaterial_samplers.
+For Pixel.frag, make sure you have ShaderName_samplers.
 
 ```glsl
 #version 450 core
