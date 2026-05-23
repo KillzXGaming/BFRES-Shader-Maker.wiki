@@ -107,7 +107,7 @@ For Pixel.frag, make sure you have alRenderMaterial_samplers.
 ```glsl
 #version 450 core
 
-#include "UniformBlocks.glsl"
+#include "Shared.glsl"
 
 layout (binding = 0) uniform sampler2D cAlbedoTexture; //@ id="_a0"
 
@@ -127,7 +127,7 @@ void main()
 
         // Apply to the frag color output.
         fFragColor.rgb = albedo.rgb * half_lambert;
-        fFragColor.a = albedo.a
+        fFragColor.a = albedo.a;
 }
 
 ```
@@ -137,6 +137,47 @@ Shaders are for the most part fairly standard. A few important notes:
 - You must define what binding/location an input/output/sampler/block uses.
 - //@ is used for meta data when building the bfsha. This keeps things like the IDs (used for the game to push the data), original sizes, default values, etc.
 
+Finally either edit Settings.json or make a new one. Add your shader folder to it under "ShaderFolder".
+
+```json
+{
+  "ShaderFolder": "Basic",
+  "BfresFolder": "Bfres",
+  "OutputShaderFolder": "Output",
+  "OutputBfresFolder": "Output",
+  "IsEmbeddedBfsha": true,
+  "IsWiiU": false,
+  "Yaz0Level": 3,
+  "BfshaSettings": {
+    "VersionMajor": 3,
+    "VersionMinor": 0,
+    "VersionMicro": 1,
+    "Platform": 1,
+    "BnshVersionMajor": 2,
+    "BnshVersionMinor": 1,
+    "BnshVersionMicro": 2,
+    "ShaderVersionMajor": 1,
+    "ShaderVersionMinor": 5,
+    "Variants": []
+  }
+}
+```
+
+Put your bfres in "Bfres" folder and run the tool. If a new settings json, drag/drop the json to the exe.
+
+<img width="366" height="55" alt="image" src="https://github.com/user-attachments/assets/9da8fce9-1efd-4ce5-9053-fc3b27cd1572" />
+
+It should compile but if not, you may need to debug it.
+
+## Debugging
+
+<img width="330" height="107" alt="image" src="https://github.com/user-attachments/assets/31c1ff7d-5207-4ec5-bba5-3f92d038144e" />
+
+If you get an error, go to tools folder, then open input.glsl.
+
+<img width="784" height="172" alt="image" src="https://github.com/user-attachments/assets/c105f8d0-a9c6-49be-917e-0f74eaa8b4ed" />
+
+Then edit the line accordingly.
 
 ## Supported Games
 
