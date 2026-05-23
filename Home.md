@@ -5,7 +5,7 @@ Notes:
 - Wii U is very experimental and you must provide gshCompile.exe to compile shaders. 
 There are plans to change to cemu shader compiler but had no success in getting basic shaders working, so help for that would be appreciated. Conversion is done in `\ShaderLibrary\WiiU\GSHCompile.cs` which uses glsl to .gsh.
 - Games can use any glsl shader, but you want to make them with original attribute, sampler, and uniform block data as the passing of data is hardcoded. The uniform block data often has to be reverse engineered per game but games with gsys engine you can often reuse the same blocks with the shaders I provide (which is used in most Nintendo games).
-- To get started on making shaders, please check the [extraction](https://github.com/KillzXGaming/BFRES-Shader-Maker/wiki/Shader-Development) guide here.
+- To get started on making brand new shaders, please check the [extraction](https://github.com/KillzXGaming/BFRES-Shader-Maker/wiki/Shader-Development) guide here.
 - This supports bfsha and bnsh NVN shaders. SharcConverter can convert .sharc to source folder, drag/drop that to exe to make sharcfb (extra edits may be needed to make it work with the compiler).
 - When processing a bfres, it will reassign the shader archive/model in materials to the glsl shaders provided. Only one shader model is supported atm but multiple is planned. 
 
