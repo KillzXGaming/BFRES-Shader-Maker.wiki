@@ -18,6 +18,8 @@ There are plans to change to cemu shader compiler but had no success in getting 
 You can extract bfres materials as json by drag/dropping the bfres to the exe. When the tool is ran, it will inject the materials.
 Note that they export to "Bfres" folder unless the SMO settings json is in the arguments so you need to copy them to "BfresSMO" for Super Mario Odyssey.
 
+<img width="734" height="497" alt="image" src="https://github.com/user-attachments/assets/50d895ba-fa9b-429b-a96c-f32c67e75e10" />
+
 ## Settings
 
 <img width="714" height="876" alt="image" src="https://github.com/user-attachments/assets/26edd09a-a569-4351-b067-e2f497078ef3" />
