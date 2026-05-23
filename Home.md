@@ -10,7 +10,7 @@ There are plans to change to cemu shader compiler but had no success in getting 
 - When processing a bfres, it will reassign the shader archive/model in materials to the glsl shaders provided. Only one shader model is supported atm but multiple is planned. 
 
 ## Tool usage
-- Add bfres/szs files to bfres folder. "Bfres" for MK8, "BfresSMO" for Super Mario Odyssey. For SMO, it will load all bfres files in the .szs.
+- Add bfres/szs files to bfres folder. "Bfres" for MK8, "BfresSMO" for Super Mario Odyssey.
 - Drag/drop the settings json of the game shader you want to edit. If you just run the exe, Settings.json is used by default.
 - To add your own shaders for another game or checking how the glsl works, refer to this [guide](https://github.com/KillzXGaming/BFRES-Shader-Maker/wiki/Shader-Development)
 
